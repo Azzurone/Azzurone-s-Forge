@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "azzurones_forge",
+  "version": "${version}",
+  "name": "Azzurone's Forge",
+  "description": "A vanilla-plus crafting workstation and material expansion.",
+  "authors": ["Azzurone"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.azzurone.forge.AzzuronesForge"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
