@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "azzurones_forge:block/weapon_forge"
+  }
+}
